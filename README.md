@@ -42,11 +42,14 @@ flowchart TD
 | --- | --- |
 | [Shared agent rules](AGENTS.md) | Boundaries, evidence and human approval |
 | [Workflow](docs/workflow.md) | Step-by-step operating procedure |
-| [Role prompts](prompts/roles.md) | Copy-ready proposer, reviewer, coordinator and implementer instructions |
+| [Role prompts](prompts/roles.md) | Copy-ready proposer, reviewer, coordinator, implementer and verifier instructions |
+| [Vietnamese role prompts](prompts/roles.vi.md) | Bản tiếng Việt của bộ prompt theo vai trò |
+| [States and labels](docs/labels.md) | Optional `council:` label naming and lifecycle states ([tiếng Việt](docs/labels.vi.md)) |
 | [Meeting issue template](.github/ISSUE_TEMPLATE/council-meeting.md) | Start a structured decision |
-| [Decision record](templates/decision.md) | Capture decisions and dissent |
+| [Decision record](templates/decision.md) | Capture decisions, dissent and PASS/FAIL/NOT TESTED test evidence |
 | [Implementation handoff](templates/task.md) | Define scope and acceptance criteria |
 | [Example meeting](examples/meeting.md) | Walk through a fictional development decision |
+| [Verifier example](examples/verifier-check.md) | See how a verifier reports PASS/FAIL/NOT TESTED against an approved scope |
 | [Contribution guide](CONTRIBUTING.md) | Improve the toolkit |
 
 ## Using different assistants

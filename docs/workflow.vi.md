@@ -14,7 +14,7 @@ AI thứ hai (ưu tiên khác nhà cung cấp) tìm lỗi logic, trường hợp
 
 ## 4. Tổng hợp
 
-AI điều phối tóm tắt lựa chọn, bằng chứng, bất đồng và câu hỏi còn thiếu. Sau tối đa ba vòng đề xuất/phản biện, chuyển người duy trì dự án quyết định nếu chưa thống nhất.
+AI điều phối tóm tắt lựa chọn, bằng chứng, bất đồng và câu hỏi còn thiếu. Đánh số từng vòng đề xuất/phản biện trong comment theo dạng `[Vòng N/3]` để theo dõi được tiến trình. Sau tối đa ba vòng đề xuất/phản biện, chuyển người duy trì dự án quyết định nếu chưa thống nhất; nếu bất đồng không giải quyết được, trình bày bất đồng đó một cách trung thực. Có thể theo dõi trạng thái vòng đời bằng các label tùy chọn trong [labels](labels.vi.md).
 
 ## 5. Người duyệt quyết định
 
@@ -23,6 +23,18 @@ Người có thẩm quyền ghi DUYỆT / APPROVED kèm lựa chọn và phạm 
 ## 6. Giao việc và kiểm tra
 
 AI thực thi chỉ làm đúng phạm vi đã duyệt. Tạo PR, dẫn Issue quyết định, ghi file thay đổi, lệnh test và kết quả thật, giới hạn chưa kiểm tra, rủi ro và phương án quay lại. Người có thẩm quyền duyệt PR theo quy định của dự án. Ghi lại quyết định và việc tiếp theo.
+
+## Bằng chứng kiểm thử
+
+Báo cáo từng tiêu chí nghiệm thu với đúng một trạng thái:
+
+- **PASS** — tiêu chí đã được kiểm tra và kết quả quan sát được đáp ứng. Kèm lệnh hoặc thao tác kiểm tra và output liên quan.
+- **FAIL** — tiêu chí đã được kiểm tra nhưng kết quả quan sát được không đáp ứng. Kèm bằng chứng và coi là blocker.
+- **NOT TESTED** — tiêu chí chưa được kiểm chứng. Ghi rõ lý do (thiếu quyền, môi trường, thời gian). Tuyên bố không có trạng thái được coi là NOT TESTED.
+
+Trước khi merge, mọi kết quả NOT TESTED trên tiêu chí nghiệm thu bắt buộc phải được kiểm thử bổ sung hoặc được người duy trì dự án chấp nhận rủi ro bằng văn bản. Các kiểm tra bắt buộc của dự án (CI, review bắt buộc, rà soát bảo mật) không thể bị bỏ qua bởi báo cáo của AI.
+
+Không báo cáo PASS khi chưa có bằng chứng quan sát được. Không chạy dịch vụ trả phí hoặc lệnh phá hủy khi chưa được ủy quyền.
 
 ## Giới hạn
 
