@@ -40,4 +40,4 @@ Number each proposal/review cycle in comments as `[Round N/3]` (see [workflow](w
 
 ## Test-evidence labels
 
-Do not create labels for test results. Report PASS / FAIL / NOT TESTED per criterion in the decision record and PR, per [workflow](workflow.md) and [templates/decision.md](../templates/decision.md).
+Do not create labels for test results. Report PASS / FAIL / NOT TESTED per criterion in the decision record and PR, per [workflow](workflow.md) and [templates/decision.md](../templates/decision.md). A NOT TESTED result on a required criterion blocks merge until retested or explicitly risk-accepted in writing by the maintainer.

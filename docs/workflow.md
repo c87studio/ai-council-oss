@@ -41,6 +41,8 @@ Report every acceptance criterion with exactly one status:
 - **FAIL** — the criterion was checked and the observed result does not meet it. Include evidence and treat it as a blocker.
 - **NOT TESTED** — the criterion was not verified. State why (missing access, environment, time). A claim without a status is treated as NOT TESTED.
 
+Before merge, every NOT TESTED result on a required acceptance criterion must be either retested or explicitly risk-accepted in writing by the human maintainer. Mandatory project checks (CI, required reviews, security review) cannot be waived by an AI report.
+
 Never report PASS without observed evidence. Do not run paid services or destructive commands without authorization.
 
 ## Operating modes

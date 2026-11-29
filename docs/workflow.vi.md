@@ -32,6 +32,8 @@ Báo cáo từng tiêu chí nghiệm thu với đúng một trạng thái:
 - **FAIL** — tiêu chí đã được kiểm tra nhưng kết quả quan sát được không đáp ứng. Kèm bằng chứng và coi là blocker.
 - **NOT TESTED** — tiêu chí chưa được kiểm chứng. Ghi rõ lý do (thiếu quyền, môi trường, thời gian). Tuyên bố không có trạng thái được coi là NOT TESTED.
 
+Trước khi merge, mọi kết quả NOT TESTED trên tiêu chí nghiệm thu bắt buộc phải được kiểm thử bổ sung hoặc được người duy trì dự án chấp nhận rủi ro bằng văn bản. Các kiểm tra bắt buộc của dự án (CI, review bắt buộc, rà soát bảo mật) không thể bị bỏ qua bởi báo cáo của AI.
+
 Không báo cáo PASS khi chưa có bằng chứng quan sát được. Không chạy dịch vụ trả phí hoặc lệnh phá hủy khi chưa được ủy quyền.
 
 ## Giới hạn

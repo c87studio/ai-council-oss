@@ -40,4 +40,4 @@ Không ảnh hưởng trạng thái vòng đời, có thể dùng kết hợp t�
 
 ## Bằng chứng kiểm thử
 
-Không tạo label cho kết quả test. Báo cáo PASS / FAIL / NOT TESTED theo từng tiêu chí trong decision record và PR, theo [workflow](workflow.vi.md) và [templates/decision.md](../templates/decision.md).
+Không tạo label cho kết quả test. Báo cáo PASS / FAIL / NOT TESTED theo từng tiêu chí trong decision record và PR, theo [workflow](workflow.vi.md) và [templates/decision.md](../templates/decision.md). Kết quả NOT TESTED trên tiêu chí bắt buộc chặn merge cho đến khi được kiểm thử bổ sung hoặc được người duy trì chấp nhận rủi ro bằng văn bản.

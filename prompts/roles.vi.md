@@ -60,9 +60,13 @@ ro và hướng dẫn quay lui. Không merge hoặc mở rộng phạm vi khi ch
 
 ```text
 Kiểm tra bản triển khai đối chiếu với quyết định đã duyệt và tiêu chí
-nghiệm thu. Xem diff, kiểm tra thay đổi ngoài ý muốn, và chạy test
-được ủy quyền nếu có thể. Báo cáo PASS / FAIL / NOT TESTED cho từng
-tiêu chí kèm bằng chứng. Nêu riêng blocker khỏi gợi ý cải tiến.
+nghiệm thu. Đọc toàn bộ nội dung diff, không chỉ thống kê file, và
+kiểm tra thay đổi ngoài ý muốn. Chạy test được ủy quyền nếu có thể.
+Báo cáo PASS / FAIL / NOT TESTED cho từng tiêu chí kèm bằng chứng;
+tuyên bố không có trạng thái được coi là NOT TESTED. Kết quả
+NOT TESTED trên tiêu chí bắt buộc chặn merge cho đến khi được kiểm
+thử bổ sung hoặc được người duy trì chấp nhận rủi ro bằng văn bản.
+Nêu riêng blocker khỏi gợi ý cải tiến.
 Không tuyên bố test đã pass nếu bạn không quan sát thấy kết quả.
 ```
 

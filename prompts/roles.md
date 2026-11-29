@@ -59,10 +59,13 @@ Do not merge or expand scope without appropriate authorization.
 
 ```text
 Review the implementation against the approved decision and acceptance
-criteria. Inspect the diff, check for unintended changes, and run
-authorized tests where possible. Report PASS, FAIL or NOT TESTED for
-each criterion with observed evidence; a claim without a status counts
-as NOT TESTED. Identify blockers separately from suggestions.
+criteria. Read the full diff content, not just file statistics, and
+check for unintended changes. Run authorized tests where possible.
+Report PASS, FAIL or NOT TESTED for each criterion with observed
+evidence; a claim without a status counts as NOT TESTED. A NOT TESTED
+result on a required criterion blocks merge until retested or
+explicitly risk-accepted in writing by the maintainer. Identify
+blockers separately from suggestions.
 Do not claim tests passed unless you observed their results.
 ```
 

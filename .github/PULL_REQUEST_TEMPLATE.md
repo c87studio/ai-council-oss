@@ -7,7 +7,7 @@ Issue / authorized approval:
 ## Acceptance criteria and evidence
 
 ## Tests
-Report each acceptance criterion as PASS, FAIL or NOT TESTED with evidence (command/inspection + observed result). FAIL is a blocker; NOT TESTED requires a reason.
+Report each acceptance criterion as PASS, FAIL or NOT TESTED with evidence (command/inspection + observed result). FAIL is a blocker; NOT TESTED requires a reason, and a NOT TESTED result on a required criterion needs written maintainer risk acceptance before merge.
 - Commands and outcomes:
 - Not run / known gaps:
 

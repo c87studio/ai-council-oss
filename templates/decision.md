@@ -20,7 +20,7 @@
 
 ## Acceptance criteria and test evidence
 
-Report each criterion with exactly one status: PASS (checked, meets it, with evidence), FAIL (checked, does not meet it, blocker), or NOT TESTED (not verified; state why).
+Report each criterion with exactly one status: PASS (checked, meets it, with evidence), FAIL (checked, does not meet it, blocker), or NOT TESTED (not verified; state why). A NOT TESTED result on a required criterion must be retested or explicitly risk-accepted in writing by the human maintainer before merge.
 
 | Criterion | Status | Command / inspection | Observed result |
 | --- | --- | --- | --- |
