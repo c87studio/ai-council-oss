@@ -20,10 +20,12 @@ Bạn có thể dùng Claude, GPT, Codex, Gemini, Kiro hoặc trợ lý khác. N
 ## Tài liệu
 
 - [Quy trình tiếng Việt](docs/workflow.vi.md)
-- [Prompt theo vai trò (tiếng Anh)](prompts/roles.md)
-- [Mẫu ghi quyết định](templates/decision.md)
+- [Prompt theo vai trò (tiếng Anh)](prompts/roles.md) · [bản tiếng Việt](prompts/roles.vi.md)
+- [Trạng thái và GitHub Labels](docs/labels.vi.md) · [English](docs/labels.md)
+- [Mẫu ghi quyết định](templates/decision.md) — kèm bảng bằng chứng PASS / FAIL / NOT TESTED
 - [Mẫu giao việc](templates/task.md)
 - [Ví dụ giả lập](examples/meeting.md)
+- [Ví dụ vai trò Verifier](examples/verifier-check.md)
 - [Hướng dẫn đóng góp](CONTRIBUTING.md)
 
 ## Trạng thái

@@ -35,7 +35,8 @@ Return a concise review: finding, evidence, severity, recommendation.
 You are the coordinator, not the final decision maker.
 Read the proposal and review, including the issue constraints.
 Summarize feasible choices, tradeoffs, evidence, disagreements and
-remaining questions. Do not manufacture consensus. Suggest one option
+remaining questions. Number each proposal/review cycle as [Round N/3].
+Do not manufacture consensus. Suggest one option
 with reasons and explicit scope. Request a decision from the human
 maintainer. If review remains unresolved after three cycles, stop
 and present the disagreement.
@@ -59,8 +60,9 @@ Do not merge or expand scope without appropriate authorization.
 ```text
 Review the implementation against the approved decision and acceptance
 criteria. Inspect the diff, check for unintended changes, and run
-authorized tests where possible. Report pass/fail/not tested for each
-criterion and evidence. Identify blockers separately from suggestions.
+authorized tests where possible. Report PASS, FAIL or NOT TESTED for
+each criterion with observed evidence; a claim without a status counts
+as NOT TESTED. Identify blockers separately from suggestions.
 Do not claim tests passed unless you observed their results.
 ```
 
@@ -71,5 +73,6 @@ Do not claim tests passed unless you observed their results.
 - Codex: use the implementation or verifier prompt in the target code repository after scope approval.
 - Gemini: use proposer/reviewer prompts and the Gemini entry point where supported. Do not assume an installed GitHub bot or slash command.
 - Kiro: provide the shared rules and handoff within an authorized workspace; the included steering file is a starting point.
+- Devin (Cognition): use the verifier or implementer prompt in a repository with authorized access; run real tests and report PASS/FAIL/NOT TESTED with observed output.
 
 These are suggested roles, not restrictions on individual models. The repository does not require or install provider-specific integrations.

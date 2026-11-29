@@ -14,7 +14,7 @@ A second assistant (preferably from another provider) challenges the proposal. R
 
 ## 4. Synthesis
 
-The coordinator produces a short decision memo with 2–3 choices when feasible, key evidence, dissent and unresolved questions. Run no more than three proposal/review cycles unless the maintainer explicitly extends the discussion. If agreement remains impossible, present the disagreement without hiding it.
+The coordinator produces a short decision memo with 2–3 choices when feasible, key evidence, dissent and unresolved questions. Number every proposal/review cycle in comments as `[Round N/3]` so progress is auditable. Run no more than three proposal/review cycles unless the maintainer explicitly extends the discussion. If agreement remains impossible, present the disagreement without hiding it. Lifecycle states may be tracked with the optional labels in [labels](labels.md).
 
 ## 5. Human decision
 
@@ -33,6 +33,16 @@ Use the [handoff template](../templates/task.md). Create a scoped branch and PR 
 
 The maintainer checks results and merges only after applicable approval and CI checks. Record actual status and follow-up actions in the [decision record](../templates/decision.md). Reopen the decision if new evidence invalidates it.
 
+## Test evidence
+
+Report every acceptance criterion with exactly one status:
+
+- **PASS** — the criterion was checked and the observed result meets it. Include the command or inspection and the relevant output.
+- **FAIL** — the criterion was checked and the observed result does not meet it. Include evidence and treat it as a blocker.
+- **NOT TESTED** — the criterion was not verified. State why (missing access, environment, time). A claim without a status is treated as NOT TESTED.
+
+Never report PASS without observed evidence. Do not run paid services or destructive commands without authorization.
+
 ## Operating modes
 
 - Manual: a human supplies issue context to each assistant and posts the responses.
@@ -47,5 +57,5 @@ Minimize context and permissions. A model's ability to access a repository is no
 - At least one independent challenge, or a documented reason why unavailable.
 - Human approval with defined scope.
 - Implementation traceable to the decision.
-- Test results distinguish pass, fail and not run.
+- Test results assign PASS, FAIL or NOT TESTED to each criterion, with evidence for PASS and FAIL.
 - No secrets, sensitive data or confidential links disclosed.

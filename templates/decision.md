@@ -18,7 +18,13 @@
 - Approved scope:
 - Non-goals:
 
-## Acceptance criteria
+## Acceptance criteria and test evidence
+
+Report each criterion with exactly one status: PASS (checked, meets it, with evidence), FAIL (checked, does not meet it, blocker), or NOT TESTED (not verified; state why).
+
+| Criterion | Status | Command / inspection | Observed result |
+| --- | --- | --- | --- |
+| | | | |
 
 ## Implementation and verification
 - PR:
