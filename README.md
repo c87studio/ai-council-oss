@@ -24,6 +24,7 @@ flowchart LR
 ## Copy and try
 
 - [Full fictional Notes App example](examples/app-ghi-chu/README.md): task, report, review, and approval.
+- [C87 draft](c87/README.md): listening & learning council member (roles, ledger template, 6-case demo, help wanted).
 - [Detailed workflow](docs/workflow.md) · [Role prompts](prompts/roles.md) · [Contributing](CONTRIBUTING.md).
 
 No bot, automatic agent-to-agent messaging, or paid services are included. If an assistant cannot write to GitHub, have it return Markdown and paste it yourself. Maintained by [C87 Studio](https://c87studio.com).
