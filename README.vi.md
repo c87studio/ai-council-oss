@@ -24,6 +24,7 @@ flowchart LR
 ## Xem và dùng thử
 
 - [Một vòng đầy đủ với App Ghi Chú giả lập](examples/app-ghi-chu/README.md): giao việc, báo cáo, phản hồi, rồi Duyệt.
+- [Bản nháp C87](c87/README.vi.md): thành viên phòng họp biết nghe – ghi sổ (mẫu sổ, gói đội, demo 6 tình huống, việc cần giúp).
 - [Quy trình chi tiết](docs/workflow.vi.md) · [Prompt theo vai trò](prompts/roles.vi.md) · [Đóng góp](CONTRIBUTING.md).
 
 Đây là bộ mẫu, không có bot hay công cụ tự gọi AI khác. AI không có quyền GitHub thì bảo nó trả Markdown để bạn tự dán. Phát triển bởi [C87 Studio](https://c87studio.com).
